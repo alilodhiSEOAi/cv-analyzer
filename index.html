@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI CV Analyzer – ATS score & job match | Ali Lodhi</title>
+<meta name="description" content="Upload your CV and get an ATS score, job match, missing keywords and rewritten bullet points in seconds. Built by Ali Lodhi, SEO and AI automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">AL</span><span><b>Ali Lodhi</b><small>SEO &amp; AI Automation</small></span></a>
+  <a class="btn ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=alilodhiseo@gmail.com&su=Hiring%20inquiry%20from%20your%20CV%20Analyzer%20site" target="_blank" rel="noopener">Hire me</a>
+</div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1>See your CV the way a recruiter's software does.</h1>
+    <p class="lead">Get an ATS score, a job-match check, missing keywords and stronger bullet points in about ten seconds. Free, and nothing you upload is stored.</p>
+    <a class="btn" href="#analyze">Analyze my CV</a>
+  </div>
+  <div class="demo" aria-hidden="true">
+    <div class="ring big" id="demo-ring" style="--p:0;--c:var(--good)"><b id="demo-n">0</b></div>
+    <ul class="demo-bars">
+      <li>Formatting<i style="--w:92%"></i></li><li>Content<i style="--w:81%"></i></li><li>Impact<i style="--w:64%"></i></li><li>Keywords<i style="--w:76%"></i></li>
+    </ul>
+  </div>
+</div></section>
+
+<main class="wrap">
+<section id="analyze" class="card">
+  <h2>Analyze your CV</h2>
+  <form id="form">
+    <label class="drop" id="drop" for="cv"><input id="cv" type="file" accept=".pdf,.docx,.txt" hidden>
+      <b id="drop-title">Drop your CV here or click to browse</b><span id="drop-sub">PDF, DOCX or TXT, up to 4 MB</span></label>
+    <details><summary>Or paste your CV text</summary><textarea id="cv_text" rows="7" placeholder="Paste your CV text here"></textarea></details>
+    <div class="row">
+      <label>Target job title<input id="job_title" placeholder="e.g. SEO Specialist" maxlength="150"></label>
+    </div>
+    <label>Job description <em>(optional, unlocks job match and missing keywords)</em><textarea id="job_description" rows="5" placeholder="Paste the job description"></textarea></label>
+    <p class="err" id="error" role="alert" hidden></p>
+    <button class="btn" id="submit">Analyze CV</button>
+  </form>
+  <div class="loading" id="loading" hidden><span class="spin"></span>Reading your CV and scoring it…</div>
+</section>
+
+<section id="result" class="card" hidden></section>
+
+<section class="card history" id="history-box" hidden>
+  <h2>Your recent analyses</h2><p class="muted">Saved only in this browser.</p><div id="history"></div>
+</section>
+
+<section class="cta">
+  <div><h2>Need SEO or AI automation for your business?</h2><p>I build search-driven growth systems and automate repetitive work with AI.</p></div>
+  <a class="btn light" href="https://mail.google.com/mail/?view=cm&fs=1&to=alilodhiseo@gmail.com&su=Hiring%20inquiry%20from%20your%20CV%20Analyzer%20site" target="_blank" rel="noopener">alilodhiseo@gmail.com</a>
+</section>
+</main>
+<footer class="wrap foot">© <span id="yr"></span> Ali Lodhi · SEO &amp; AI Automation · Your CV is analyzed by AI and is not stored on our servers.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
