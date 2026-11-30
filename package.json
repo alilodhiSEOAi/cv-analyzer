@@ -1,0 +1,1 @@
+{ "name": "ali-lodhi-cv-analyzer", "version": "3.0.0", "private": true, "scripts": { "dev": "netlify dev" } }
